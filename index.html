@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+height:100vh;
+overflow:hidden;
+font-family:Poppins,sans-serif;
+
+background:linear-gradient(-45deg,
+#ff9ec4,
+#ffc4e1,
+#ffd6f4,
+#b8f2ff,
+#d9b3ff);
+
+background-size:400% 400%;
+
+animation:bgMove 18s ease infinite;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+@keyframes bgMove{
+
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+
+}
+
+.card{
+
+width:800px;
+max-width:90%;
+
+padding:50px;
+
+border-radius:35px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(18px);
+
+border:2px solid rgba(255,255,255,.4);
+
+box-shadow:
+0 20px 60px rgba(0,0,0,.25);
+
+text-align:center;
+
+position:relative;
+
+z-index:20;
+
+animation:appear 2s ease;
+
+}
+
+@keyframes appear{
+
+from{
+
+opacity:0;
+transform:scale(.6) translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+h1{
+
+font-family:"Great Vibes",cursive;
+
+font-size:78px;
+
+color:white;
+
+text-shadow:
+
+0 0 15px #fff,
+
+0 0 35px #ff69b4,
+
+0 0 60px hotpink;
+
+animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+text-shadow:
+0 0 10px white,
+0 0 25px hotpink;
+}
+
+to{
+
+text-shadow:
+0 0 20px white,
+0 0 50px deeppink,
+0 0 90px deeppink;
+
+}
+
+}
+
+p{
+
+margin-top:25px;
+
+font-size:22px;
+
+color:white;
+
+line-height:1.8;
+
+}
+
+.name{
+
+font-size:46px;
+
+font-weight:bold;
+
+margin:18px 0;
+
+color:#fff;
+
+text-shadow:0 0 15px white;
+
+}
+
+.footer{
+
+margin-top:30px;
+
+font-size:20px;
+
+color:white;
+
+}
+
+/******** CAKE ********/
+
+.cake{
+
+position:relative;
+
+margin:45px auto;
+
+width:180px;
+
+height:140px;
+
+}
+
+.layer{
+
+position:absolute;
+
+bottom:0;
+
+width:180px;
+
+height:90px;
+
+background:#ff8ab3;
+
+border-radius:15px;
+
+}
+
+.icing{
+
+position:absolute;
+
+bottom:75px;
+
+width:180px;
+
+height:25px;
+
+background:white;
+
+border-radius:20px;
+
+}
+
+.candle{
+
+position:absolute;
+
+bottom:100px;
+
+width:12px;
+
+height:50px;
+
+background:white;
+
+left:50%;
+
+transform:translateX(-50%);
+
+border-radius:10px;
+
+}
+
+.flame{
+
+position:absolute;
+
+bottom:145px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:20px;
+
+height:28px;
+
+background:gold;
+
+border-radius:50% 50% 50% 50%;
+
+box-shadow:0 0 25px yellow;
+
+animation:flicker .25s infinite;
+
+}
+
+@keyframes flicker{
+
+0%{transform:translateX(-50%) scale(1);}
+50%{transform:translateX(-50%) scale(1.15);}
+100%{transform:translateX(-50%) scale(.95);}
+
+}
+
+/******** HEARTS ********/
+
+.heart{
+
+position:absolute;
+
+bottom:-100px;
+
+font-size:25px;
+
+color:#ff3f91;
+
+animation:float linear infinite;
+
+opacity:.85;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0) scale(.5);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) scale(1.8);
+
+opacity:0;
+
+}
+
+}
+
+/******** STARS ********/
+
+.star{
+
+position:absolute;
+
+color:white;
+
+font-size:18px;
+
+animation:twinkle 2s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.2;
+transform:scale(.8);
+
+}
+
+50%{
+
+opacity:1;
+transform:scale(1.5);
+
+}
+
+}
+
+/******** SPARKLES ********/
+
+.sparkle{
+
+position:absolute;
+
+width:4px;
+height:4px;
+
+background:white;
+
+border-radius:50%;
+
+animation:spark 5s linear infinite;
+
+}
+
+@keyframes spark{
+
+0%{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+30%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-100vh);
+
+opacity:0;
+
+}
+
+}
+
+button{
+
+margin-top:35px;
+
+padding:15px 35px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:50px;
+
+background:white;
+
+color:#ff2f80;
+
+cursor:pointer;
+
+transition:.4s;
+
+font-weight:bold;
+
+}
+
+button:hover{
+
+transform:scale(1.1);
+
+box-shadow:0 0 30px white;
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<h1>Happy Birthday!</h1>
+
+<div class="name">❤️ My Mom Nadia ❤️</div>
+
+<div class="cake">
+
+<div class="layer"></div>
+
+<div class="icing"></div>
+
+<div class="candle"></div>
+
+<div class="flame"></div>
+
+</div>
+
+<p>
+
+May this special day bring you endless happiness,
+beautiful memories,
+and dreams that come true.
+
+Wishing you love, laughter,
+success and magical moments today and always.
+
+
+
+</p>
+
+<button onclick="celebrate()">
+Celebrate 🎉
+</button>
+
+<div class="footer">
+Made with ❤️ especially for you
+</div>
+
+</div>
+
+<script>
+
+/******** HEARTS ********/
+
+function heart(){
+
+const h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=(6+Math.random()*5)+"s";
+
+h.style.fontSize=(18+Math.random()*30)+"px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>h.remove(),11000);
+
+}
+
+setInterval(heart,350);
+
+/******** STARS ********/
+
+for(let i=0;i<120;i++){
+
+const s=document.createElement("div");
+
+s.className="star";
+
+s.innerHTML="★";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+s.style.animationDelay=Math.random()*3+"s";
+
+s.style.fontSize=(8+Math.random()*20)+"px";
+
+document.body.appendChild(s);
+
+}
+
+/******** SPARKLES ********/
+
+for(let i=0;i<70;i++){
+
+const sp=document.createElement("div");
+
+sp.className="sparkle";
+
+sp.style.left=Math.random()*100+"vw";
+
+sp.style.animationDuration=(4+Math.random()*6)+"s";
+
+sp.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(sp);
+
+}
+
+function celebrate(){
+
+for(let i=0;i<120;i++) heart();
+
+}
+
+</script>
+
+</body>
+</html>
